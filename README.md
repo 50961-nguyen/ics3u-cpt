@@ -65,6 +65,7 @@ Submit a planning package that includes:
 - The proposal should be clear, concise, and demonstrate thoughtful planning. This stage is crucial for setting a strong foundation for your project.
 - You will receive feedback on your proposal to help guide your development process.
 - Make sure to address any feedback before moving on to the coding stage.
+- You will receive a message on Google Classroom if your proposal has been approved, or if you need to make any corrections. 
 
 ### Success Criteria Checklist — Part 1
 [ ] Project title is clearly stated \
@@ -84,7 +85,7 @@ Submit a planning package that includes:
 | 1 day | −5% |
 | 2 days | −10% |
 | 3 days | −15% |
-| After 3 days (closure date: **May 30, 2026**) | **0% — not accepted** |
+| After 3 days (closure date: **Friday May 29, 2026**) | **0% — not accepted** |
 
 [↑ Back to Table of Contents](#table-of-contents)
 
@@ -183,7 +184,7 @@ A short paragraph explaining what your project does, who it is for, and what pro
 | 1 day | −5% |
 | 2 days | −10% |
 | 3 days | −15% |
-| After 3 days (closure date: **June 14, 2026**) | **0% — not accepted** |
+| After 3 days (closure date: **Monday June 15, 2026**) | **0% — not accepted** |
 
 [↑ Back to Table of Contents](#table-of-contents)
 
