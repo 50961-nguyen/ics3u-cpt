@@ -45,7 +45,7 @@ Your final Python code must include all of the following:
 
 Submit a planning package that includes:
 
-1. **Project Proposal (1 page max)**
+1. **Project Proposal (1-2 pages max)**
 	- Project title
 	- Game or software choice
 	- Target user
@@ -63,9 +63,9 @@ Submit a planning package that includes:
 ### Submission via Github:
 - You can submit this as a single PDF document or a Word document. 
 - The proposal should be clear, concise, and demonstrate thoughtful planning. This stage is crucial for setting a strong foundation for your project.
-- You will receive feedback on your proposal to help guide your development process.
-- Make sure to address any feedback before moving on to the coding stage.
 - You will receive a message on Google Classroom if your proposal has been approved, or if you need to make any corrections. 
+	- You will receive feedback on your proposal to help guide your development process.
+	- Make sure to address any feedback before moving on to the coding stage.
 
 ### Success Criteria Checklist — Part 1
 [ ] Project title is clearly stated \
