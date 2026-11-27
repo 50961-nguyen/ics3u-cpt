@@ -41,7 +41,7 @@ Your final Python code must include all of the following:
 
 ---
 
-## Part 1: Proposal + Planning Stage (15%) - Due Wednesday May 27, 2026 by 1:00 PM
+## Part 1: Proposal + Planning Stage (15%) - Due Wednesday December 16 by 2:20 PM
 
 Submit a planning package that includes:
 
@@ -60,7 +60,7 @@ Submit a planning package that includes:
 3. **Design Sketches**
 	- Menu/interface sketch OR game design sketch
 
-### Submission via Github:
+### Submission via GitHub:
 - You can submit this as a single PDF document or a Word document. 
 - The proposal should be clear, concise, and demonstrate thoughtful planning. This stage is crucial for setting a strong foundation for your project.
 - You will receive a message on Google Classroom if your proposal has been approved, or if you need to make any corrections. 
@@ -85,13 +85,13 @@ Submit a planning package that includes:
 | 1 day | −5% |
 | 2 days | −10% |
 | 3 days | −15% |
-| After 3 days (closure date: **Friday May 29, 2026**) | **0% — not accepted** |
+| After 3 days (closure date: **Friday December 18, 2026**) | **0% — not accepted** |
 
 [↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
-## Part 2: Application (70%) - DUE Thursday June 11, 2026 by 1:00 PM
+## Part 2: Application (70%) - DUE Thursday January 21, 2027 by 1:00 PM (start of class)
 
 Build and submit your completed Python application.
 
@@ -184,13 +184,13 @@ A short paragraph explaining what your project does, who it is for, and what pro
 | 1 day | −5% |
 | 2 days | −10% |
 | 3 days | −15% |
-| After 3 days (closure date: **Monday June 15, 2026**) | **0% — not accepted** |
+| After 3 days (closure date: **Monday January 25, 2027**) | **0% — not accepted** |
 
 [↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
-## Part 3: Interview (15%) - Scheduled between June 12, 2026 and June 15, 2026
+## Part 3: Interview (15%) - Scheduled between June 21, 2027 and June 25, 2027
 Each student/pair will complete a 15 minute interview/conference with Mr. Nguyen.
 
 You must be able to:
@@ -294,12 +294,6 @@ Run Python on Android or iOS devices.
 > **Tip:** For the CPT, focus on getting your core Python app working first. Packaging and deployment are bonus challenges — but a great way to stand out!
 
 ---
-
-### Recommended Learning Order for Beginners
-1. Get your `.py` program working fully in the terminal.
-2. Try **Tkinter** (desktop) or **Streamlit** (web) to add a simple interface.
-3. Use **PyInstaller** or **Streamlit Cloud** to share it with others.
-4. Explore **Kivy** or **BeeWare** if you want to go mobile.
 
 [↑ Back to Table of Contents](#table-of-contents)
 
