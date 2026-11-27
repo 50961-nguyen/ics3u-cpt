@@ -4,13 +4,28 @@
 You have an option of working individually or in pairs for this CPT. If you choose to work in pairs, both students will receive grade based on their individual contributions **and** peer assessment form.
 > **Working in Pairs:** **both students must submit a peer assessment form** by the end of the CPT. The form will be provided later. 
 
-In this culminating task, you will design and build a **Python application**. You may choose one of the following:
+In this culminating task, you will design and build a **Python application** based on a **theme**. You may choose one of the following:
 - a **simple game** (e.g., trivia, guessing, text adventure, score-based game), or
 - a **software tool** (e.g., organizer, tracker, study helper, calculator system).
 
-Your project must demonstrate your understanding of core ICS3U programming concepts.
+Your project must demonstrate your understanding of core ICS3U programming concepts. You may use advanced concepts if you wish, but they are not required. You should be able to explain any code you submit and how it works.
 
-**Note:** to get Level 4, your project must work correctly as a software application and also show creativity and thoughtful design. 
+**THEME: Save the Ecosystems** — you choose something related to this theme, but it must be appropriate for school and respectful of others.
+
+Some examples (but not limited to) includes:
+- Waste Sorting: Players drag items into correct recycling, compost, or garbage bins before time runs out. 
+- Litter Cleanup Challenge: Character cleans a park, schoolyard, or beach while avoiding obstacles
+- Water Conservation Quest: Fix leaking pipes and turn off taps before water is waster 
+- Pollinator Rescue: Guide bees to native flowers while avoiding pesticides and hazards
+- Eco-Friendly School: Make choices to reduce the school’s energy use and waste production
+- Tree Planting Adventure: Plant trees and protect them from drought, insects and development.
+- Save the Great Lakes: Collect garbage while avoiding wildlife
+- Fast Fashion Frenzy: Sort clothing items into donate, reuse, recycle, or garbage bins before the time runs out. 
+- Fashion Runner: Endless runner where players collect sustainable clothing and avoid fast-fashion purchases. 
+- Green Gathering:  Food prep style game where players make and serve vegan and vegetarian options.
+- Garden City: Grow and cultivate different types of plants and vegetables. 
+
+**Note:** To get Level 4, your project must work correctly as a software application and also show creativity and thoughtful design. 
 Focus on making a project that is fun, useful, or interesting to you!
 
 ---
@@ -77,7 +92,7 @@ Submit a planning package that includes:
 [ ] File usage plan explains what data will be saved and read\
 [ ] AI Use Log + chat logs included (if AI was used)\
 [ ] A menu/interface or game design sketch is included\
-[ ] Document is submitted to GitHub by **Wednesday May 27, 2026**
+[ ] Document is submitted to GitHub by **Wednesday December 16, 2026**
 
 ### Part 1: Late Policy
 | Days Late | Penalty |
@@ -216,6 +231,7 @@ If you have a valid reason for missing the scheduled interview, please contact M
 [ ] You can identify a challenge you faced and how you solved it\
 [ ] You can suggest a feature or improvement you would add with more time\
 [ ] You can justify your design choices (e.g., why you structured things the way you did)\
+[ ] You can explain how you would approach a similar project in the future\
 [ ] Interview is attended during the scheduled window (**June 12–15, 2026**)
 
 [↑ Back to Table of Contents](#table-of-contents)
@@ -253,33 +269,19 @@ Below are beginner-friendly resources for each path.
 
 ---
 
-### Desktop App
+### Desktop GUIs and Games
 Turn your Python script into a window-based app with buttons, menus, and text fields.
 
 | Tool | Best For | Resources |
 |------|----------|-----------|
 | **Tkinter** | Simplest option — already built into Python | [Python Docs – Tkinter](https://docs.python.org/3/library/tkinter.html) · [TkDocs Tutorial](https://tkdocs.com/tutorial/) |
-| **PySimpleGUI** | Beginner-friendly wrapper over Tkinter | [PySimpleGUI Docs](https://www.pysimplegui.org/) |
 | **CustomTkinter** | Modern-looking UI built on Tkinter | [CustomTkinter GitHub](https://github.com/TomSchimansky/CustomTkinter) |
+| **pygame** | for games with graphics and sound (not GUI apps) | [Pygame Docs](https://www.pygame.org/docs/) · [Pygame Tutorial (YouTube)](https://www.youtube.com/watch?v=FfWpgLFMI7w) |
+| **Arcade** | Modern 2D game development | [Arcade Docs](https://arcade.academy/) · [Arcade Tutorial (YouTube)](https://www.youtube.com/playlist?list=PL5tcWH50139781409) |
 
-**Packaging your desktop app into a `.exe`:**
+**Packaging your desktop app into a `.exe` (OPTIONAL):**
 - [PyInstaller](https://pyinstaller.org/) — bundles your `.py` file into a standalone executable (`pip install pyinstaller`)
 - [Auto-PY-to-EXE](https://github.com/brentvollebregt/auto-py-to-exe) — a GUI tool on top of PyInstaller, great for beginners
-
----
-
-### Web App
-Build a website or web tool powered by Python on the backend.
-
-| Tool | Best For | Resources |
-|------|----------|-----------|
-| **Flask** | Lightweight, minimal setup — great for beginners | [Flask Quickstart](https://flask.palletsprojects.com/en/stable/quickstart/) · [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) |
-| **Streamlit** | Fastest way to turn a Python script into a shareable web app | [Streamlit Docs](https://docs.streamlit.io/) · [Streamlit Gallery](https://streamlit.io/gallery) |
-
-**Deploying for free:**
-- [Streamlit Community Cloud](https://streamlit.io/cloud) — free hosting for Streamlit apps directly from GitHub
-- [Render](https://render.com/) — free tier for Flask apps
-- [PythonAnywhere](https://www.pythonanywhere.com/) — beginner-friendly Python web hosting
 
 ---
 
