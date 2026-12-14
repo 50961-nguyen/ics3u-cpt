@@ -76,7 +76,7 @@ Submit a planning package that includes:
 	- Menu/interface sketch OR game design sketch
 
 ### Submission via GitHub:
-- You can submit this as a single PDF document or a Word document. 
+- On Google Classroom as a Google Doc (with a history of edits)
 - The proposal should be clear, concise, and demonstrate thoughtful planning. This stage is crucial for setting a strong foundation for your project.
 - You will receive a message on Google Classroom if your proposal has been approved, or if you need to make any corrections. 
 	- You will receive feedback on your proposal to help guide your development process.
