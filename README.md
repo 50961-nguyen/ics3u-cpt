@@ -1,5 +1,7 @@
 ## ICS3U Culminating Performance Task (CPT)
 
+### NOTE: when you finished your CPT, rename this file as "ics3u-cpt.md" so you can create your README.md file. 
+
 ### Build a Python Application (Game or Software)
 You have an option of working individually or in pairs for this CPT. If you choose to work in pairs, both students will receive grade based on their individual contributions **and** peer assessment form.
 > **Working in Pairs:** **both students must submit a peer assessment form** by the end of the CPT. The form will be provided later. 
