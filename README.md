@@ -193,7 +193,7 @@ A short paragraph explaining what your project does, who it is for, and what pro
 [ ] `README` contains: description, how to run, feature list, known limitations\
 [ ] AI Use Log + chat logs are included (if AI was used)\
 [ ] Peer assessment is submitted (if working in pairs)\
-[ ] Submitted to GitHub by **Thursday June 11, 2026 by 1:00 PM**
+[ ] Submitted to GitHub by **Wednesday January 20, 2027 by 2:20 PM**
 
 ### Late Policy — Part 2
 | Days Late | Penalty |
@@ -207,7 +207,7 @@ A short paragraph explaining what your project does, who it is for, and what pro
 
 ---
 
-## Part 3: Interview (15%) - Scheduled between June 21, 2027 and June 25, 2027
+## Part 3: Interview (15%) - Scheduled between January 21, 2027 and January 25, 2027
 Each student/pair will complete a 15 minute interview/conference with Mr. Nguyen.
 
 You must be able to:
